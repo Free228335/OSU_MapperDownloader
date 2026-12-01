@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+osu_config.json
+beatmap_downloads/
+download_errors.txt
+gui_error.log
+*.part
+.osu_entries.json
+docs/*.bak

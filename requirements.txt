@@ -1,0 +1,2 @@
+osu.py>=4.0
+requests>=2.28
